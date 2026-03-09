@@ -1,6 +1,6 @@
 export const studentDetails = {
-  name: "BOGIRI VENKATA DHANEEP",
-  registerNumber: "2200031407",
+  name: "K.MANIKATA",
+  registerNumber: "2200040223",
   department: "Computer Science and Engineering",
 };
 
