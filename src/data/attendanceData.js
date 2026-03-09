@@ -1,7 +1,7 @@
 export const studentDetails = {
   name: "K.MANIKATA",
   registerNumber: "2200040223",
-  department: "Computer Science and Engineering",
+  department: "Computer Science and Engineerin",
 };
 
 export const attendanceSubjects = [
